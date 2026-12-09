@@ -1,0 +1,27 @@
+# Opens an issue when a family sends recipe files through the site, so someone
+# knows to type them up. The issue carries only a reference and a file count;
+# the files, names and email addresses stay private.
+name: New recipe submissions
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+permissions:
+  issues: write
+jobs:
+  announce:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          INBOX_KEY: ${{ secrets.INBOX_KEY }}
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          INBOX: https://nanasbox.pages.dev/api/inbox
+        run: |
+          set -euo pipefail
+          curl -fsS -H "Authorization: Bearer $INBOX_KEY" "$INBOX" > inbox.json
+          jq -r '.pending[] | "\(.id) \(.files)"' inbox.json | while read -r id files; do
+            gh issue create --repo "$REPO" --title "New recipe submission $id" \
+              --body "A family sent recipes through the site: $files file(s), reference \`$id\`. They are waiting in the private inbox to be typed up and added as a book."
+            curl -fsS -X POST -H "Authorization: Bearer $INBOX_KEY" "$INBOX?ack=$id" > /dev/null
+          done
