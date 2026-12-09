@@ -176,8 +176,8 @@ listPage({ path: 'recipes/index.html', title: 'All recipes', heading: `All ${rec
 // ---------- books ----------
 write('books/index.html', page({
   title: 'Books', cls: 'books',
-  body: `<main class="wrap"><h1 class="page-h">Books</h1><p class="list-intro">Each book is one family's collection, kept in its own folder.</p>
-<div class="booklist">${books.map((b) => `<a class="book" href="/books/${b.dir}/"><span class="book-icon">${esc(b.icon || '🍽️')}</span><span class="book-title">${esc(b.title)}</span><span class="book-family">${esc(b.family)}</span><span class="book-desc">${esc(b.description)}</span><span class="book-count">${plural(b.recipes.length, 'recipe')}</span></a>`).join('\n')}
+  body: `<main class="wrap"><h1 class="page-h">Books</h1><p class="list-intro">Each book is one family's collection.</p>
+<div class="booklist">${books.map((b) => `<a class="book" href="/books/${b.dir}/"><span class="book-icon">${esc(b.icon || '🍽️')}</span><span class="book-title">${esc(b.title)}</span>${b.family_name || typeof b.family === 'string' ? `<span class="book-family">${esc(b.family_name || b.family)}</span>` : ''}<span class="book-desc">${esc(b.description)}</span><span class="book-count">${plural(b.recipes.length, 'recipe')}</span></a>`).join('\n')}
 <a class="book book-new" href="/contribute/"><span class="book-icon">＋</span><span class="book-title">Your family's book</span><span class="book-desc">Recipes and photos in a folder. Here is how to send them.</span></a></div></main>`,
 }));
 for (const b of books) {
