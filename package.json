@@ -1,0 +1,14 @@
+{
+  "name": "awesome-recipe-playbook",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "build": "node build.mjs",
+    "serve": "npx --yes serve dist -l 4173"
+  },
+  "dependencies": {
+    "sharp": "^0.35.6",
+    "yaml": "^2.6.0"
+  }
+}

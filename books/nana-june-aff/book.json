@@ -1,0 +1,72 @@
+{
+  "id": "nana-june-aff",
+  "title": "Nana June's Box",
+  "family": [
+    {
+      "name": "June E. Aff (née Malehorn)",
+      "relation": "Nana. 1919–2017",
+      "tag": "June Aff"
+    },
+    {
+      "name": "Eugenie Emma Malehorn (née Walser)",
+      "relation": "June's mother. E.W.M. on the cards",
+      "tag": "Eugenie W. Malehorn"
+    },
+    {
+      "name": "Clarence Chester Malehorn",
+      "relation": "June's father. C.C.M. on the cards",
+      "tag": "Clarence Chester Malehorn"
+    },
+    {
+      "name": "Anna Malehorn",
+      "relation": "“Mother Malehorn” and “Mother M.” on the cards",
+      "tag": "Anna Malehorn"
+    },
+    {
+      "name": "John E. Aff, Jr.",
+      "relation": "June's husband"
+    },
+    {
+      "name": "Carol, David and John III",
+      "relation": "June and John's children"
+    },
+    {
+      "name": "John IV, Susan, Julia and Derek",
+      "relation": "their grandchildren"
+    }
+  ],
+  "keeper": "June Aff",
+  "icon": "🗃️",
+  "description": "June Aff's recipe box: 150 recipes on index cards, typed and handwritten between 1911 and 1975, photographed card by card.",
+  "photographed": "Christmas Day 2022",
+  "license": "CC BY-SA 4.0",
+  "featured": [
+    "snickerdoodles",
+    "sand-tarts",
+    "maryland-crab-imperial",
+    "lindy-s-famous-cheese-cake",
+    "shoo-fly-pie"
+  ],
+  "story": [
+    "June E. Aff was born June Malehorn in Philadelphia on August 11, 1919, the daughter of Clarence Chester Malehorn and Eugenie Emma Malehorn (born Walser). She married John E. Aff, Jr., lived for many years in Havertown, Pennsylvania, and later in Maple Shade, New Jersey. She died on February 1, 2017, aged 97.",
+    "Her box holds more than her own cooking. Cards marked E.W.M. are her mother Eugenie's, cards marked C.C.M. are her father Clarence's, and the sand tarts, apple butter and stuffed peppers are credited to Anna Malehorn. Friends and relatives are in here too: Anna Dietz, Alma Dietz Horn, Cora, Doris, Edna Dickinson, May Thielens, Aunt Jenny.",
+    "The cards come from Philadelphia and its suburbs. There are clippings from the Evening Bulletin, a barbecue sauce from the Philadelphia Electric Company, and a chicken fricassee from the Hotel Traymore in Atlantic City.",
+    "The cards were photographed on Christmas Day 2022."
+  ],
+  "album": [
+    {
+      "src": "about/june-swim-clipping.jpg",
+      "title": "A Hand for the Water Babies",
+      "caption": "“Director of Public Welfare Woodruff congratulates June Malehorn, winner of an event in the city pool at 26th and Master sts.” Philadelphia Inquirer, August 15, 1930s."
+    },
+    {
+      "src": "about/june-volunteer-clipping.jpg",
+      "title": "Havertown: June Aff",
+      "caption": "“June is a lunch volunteer, faithfully volunteering in the kitchen to serve lunches three days each week. Once, when in the hospital, she told the doctors she had to be discharged soon because she had work to do at the Center. She is always caring and kind.”"
+    }
+  ],
+  "portrait": {
+    "src": "about/june-portrait.jpg",
+    "caption": "June Aff"
+  }
+}

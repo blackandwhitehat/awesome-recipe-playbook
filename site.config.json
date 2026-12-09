@@ -1,0 +1,373 @@
+{
+  "title": "Nana's Box",
+  "short_title": "Nana's Box",
+  "description": "Recipes passed down with love, from our family to yours. Starting with Nana June's box: 150 cards from June Aff and the Aff family.",
+  "repo": "blackandwhitehat/awesome-recipe-playbook",
+  "noindex": true,
+  "courses": [
+    {
+      "slug": "cookies",
+      "name": "Cookies"
+    },
+    {
+      "slug": "cakes",
+      "name": "Cakes"
+    },
+    {
+      "slug": "pies-desserts",
+      "name": "Pies and fruit desserts"
+    },
+    {
+      "slug": "puddings",
+      "name": "Puddings and custards"
+    },
+    {
+      "slug": "frostings",
+      "name": "Frostings"
+    },
+    {
+      "slug": "breads",
+      "name": "Breads, biscuits and pancakes"
+    },
+    {
+      "slug": "appetizers",
+      "name": "Appetizers"
+    },
+    {
+      "slug": "soups",
+      "name": "Soups"
+    },
+    {
+      "slug": "salads",
+      "name": "Salads"
+    },
+    {
+      "slug": "seafood",
+      "name": "Seafood"
+    },
+    {
+      "slug": "poultry",
+      "name": "Chicken"
+    },
+    {
+      "slug": "meat",
+      "name": "Meat"
+    },
+    {
+      "slug": "vegetables-sides",
+      "name": "Vegetables and sides"
+    },
+    {
+      "slug": "sauces-dressings",
+      "name": "Sauces and dressings"
+    },
+    {
+      "slug": "pickles-preserves",
+      "name": "Pickles and preserves"
+    },
+    {
+      "slug": "drinks",
+      "name": "Drinks"
+    },
+    {
+      "slug": "other",
+      "name": "Everything else"
+    }
+  ],
+  "cuisines": {
+    "american": "American",
+    "american-regional": "American regional",
+    "pennsylvania-dutch": "Pennsylvania Dutch",
+    "french": "French",
+    "italian": "Italian",
+    "german": "German",
+    "spanish": "Spanish",
+    "irish": "Irish",
+    "filipino": "Filipino",
+    "chinese-american": "Chinese-American",
+    "jewish-american": "Jewish-American"
+  },
+  "ingredient_tags": {
+    "butter": [
+      "butter",
+      "margarine",
+      "margerine",
+      "oleo"
+    ],
+    "eggs": [
+      "egg"
+    ],
+    "cream": [
+      "cream",
+      "half and half"
+    ],
+    "sour cream": [
+      "sour cream"
+    ],
+    "cream cheese": [
+      "cream cheese"
+    ],
+    "cheese": [
+      "cheese",
+      "parmesan",
+      "roquefort",
+      "cheddar"
+    ],
+    "milk": [
+      "milk"
+    ],
+    "buttermilk": [
+      "buttermilk",
+      "sour milk"
+    ],
+    "molasses": [
+      "molasses"
+    ],
+    "brown sugar": [
+      "brown sugar"
+    ],
+    "chocolate": [
+      "chocolate",
+      "cocoa"
+    ],
+    "lemon": [
+      "lemon"
+    ],
+    "orange": [
+      "orange"
+    ],
+    "lime": [
+      "lime"
+    ],
+    "apple": [
+      "apple"
+    ],
+    "plum": [
+      "plum"
+    ],
+    "raisins": [
+      "raisin"
+    ],
+    "pineapple": [
+      "pineapple"
+    ],
+    "cranberry": [
+      "cranberr"
+    ],
+    "pumpkin": [
+      "pumpkin"
+    ],
+    "peach": [
+      "peach"
+    ],
+    "coconut": [
+      "coconut"
+    ],
+    "walnuts": [
+      "walnut"
+    ],
+    "almonds": [
+      "almond"
+    ],
+    "nuts": [
+      "nuts",
+      "pecan"
+    ],
+    "cinnamon": [
+      "cinnamon"
+    ],
+    "ginger": [
+      "ginger"
+    ],
+    "nutmeg": [
+      "nutmeg"
+    ],
+    "rice": [
+      "rice"
+    ],
+    "bread": [
+      "bread",
+      "crumbs"
+    ],
+    "tapioca": [
+      "tapioca"
+    ],
+    "cornstarch": [
+      "cornstarch"
+    ],
+    "shrimp": [
+      "shrimp"
+    ],
+    "crab": [
+      "crab"
+    ],
+    "lobster": [
+      "lobster"
+    ],
+    "clams": [
+      "clam"
+    ],
+    "tuna": [
+      "tuna"
+    ],
+    "cod": [
+      "cod"
+    ],
+    "chicken": [
+      "chicken"
+    ],
+    "veal": [
+      "veal"
+    ],
+    "beef": [
+      "beef",
+      "steak",
+      "hamburg"
+    ],
+    "lamb": [
+      "lamb"
+    ],
+    "pork": [
+      "pork",
+      "ham",
+      "bacon",
+      "sausage"
+    ],
+    "venison": [
+      "venison"
+    ],
+    "tomato": [
+      "tomato",
+      "catsup",
+      "ketchup"
+    ],
+    "onion": [
+      "onion"
+    ],
+    "garlic": [
+      "garlic"
+    ],
+    "peppers": [
+      "green pepper",
+      "red pepper",
+      "peppers",
+      "pimento"
+    ],
+    "mushrooms": [
+      "mushroom"
+    ],
+    "potatoes": [
+      "potato"
+    ],
+    "cabbage": [
+      "cabbage"
+    ],
+    "carrots": [
+      "carrot"
+    ],
+    "corn": [
+      "corn "
+    ],
+    "zucchini": [
+      "zucchini"
+    ],
+    "cucumber": [
+      "cucumber",
+      "pickle"
+    ],
+    "beets": [
+      "beet"
+    ],
+    "wine": [
+      "wine",
+      "sherry",
+      "burgundy",
+      "vermouth"
+    ],
+    "rum": [
+      "rum"
+    ],
+    "vinegar": [
+      "vinegar"
+    ],
+    "mayonnaise": [
+      "mayonnaise"
+    ],
+    "gelatin": [
+      "gelatin",
+      "jello",
+      "jell-o"
+    ]
+  },
+  "pantry_keys": {
+    "cream of tartar": [
+      "cream of tartar"
+    ],
+    "baking soda": [
+      "baking soda",
+      "soda"
+    ],
+    "baking powder": [
+      "baking powder"
+    ],
+    "salt": [
+      "salt"
+    ],
+    "pepper": [
+      "black pepper",
+      "white pepper",
+      "pepper"
+    ],
+    "vanilla": [
+      "vanilla"
+    ],
+    "flour": [
+      "flour"
+    ],
+    "sugar": [
+      "sugar"
+    ],
+    "confectioners sugar": [
+      "confectioner",
+      "powdered sugar",
+      "10x"
+    ],
+    "shortening": [
+      "shortening",
+      "crisco",
+      "spry",
+      "lard"
+    ],
+    "oil": [
+      " oil"
+    ],
+    "water": [
+      "water"
+    ],
+    "paprika": [
+      "paprika"
+    ],
+    "mustard": [
+      "mustard"
+    ],
+    "worcestershire": [
+      "worcestershire",
+      "worchestershire"
+    ],
+    "cloves": [
+      "cloves"
+    ],
+    "cayenne": [
+      "cayenne"
+    ],
+    "parsley": [
+      "parsley"
+    ],
+    "celery": [
+      "celery"
+    ]
+  },
+  "tagline": "Recipes passed down with love, from our family to yours.",
+  "url": "https://nanasbox.com",
+  "turnstile_sitekey": "0x4AAAAAAGn5xgUGq1y65S_v"
+}
